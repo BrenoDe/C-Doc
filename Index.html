@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Prontuarios</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body>
+    <header>
+        <div class="Icone_pesquisa">
+            <img src="/Icones/Clinica de Olhos Dr. Moacir Cunha.png" alt="Clinica de Olhos Dr.Moacir Cunha" width="300">
+            
+            <h1>Solicitar prontuarios</h1>
+        
+            <label for="data">Data:</label>
+                <input type="date" id="data" name="nome">
+
+                <label for="Solicitante">Solicitante:</label>
+                <select name="Solicitante" id="Solicitante">
+                    <option>Tadeu</option>
+                    <option>Breno</option>
+                    <option>Monaliza</option>
+                    <option>Camila</option>
+                </select>
+
+                <button type="submit">Pesquisar</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="solicitados" id="ListaSolicitados">
+                <h2>Solicitados</h2>
+
+                <div class="cabecalho">
+
+                    <span></span>
+                    <span>Nome</span>
+                    <span>Prontuário</span>
+                    <span>Setor</span>
+                    <span>Mensagem</span>
+                    <span>Solicitante</span>
+                    <span>Data</span>
+
+                </div>
+
+               
+        </div>
+
+        <div class="procurando" id="ListaProcurando">
+            <h2>Procurando</h2>
+
+            <div class="cabecalho">
+
+                    <span></span>
+                    <span>Nome</span>
+                    <span>Prontuário</span>
+                    <span>Setor</span>
+                    <span>Mensagem</span>
+                    <span>Solicitante</span>
+                    <span>Data</span>
+
+            </div>
+
+        </div>
+
+        <div class="encontrados" id="ListaEncontrados">
+            <h2>Encontrados</h2>
+
+            <div class="cabecalho">
+
+                    <span></span>
+                    <span>Nome</span>
+                    <span>Prontuário</span>
+                    <span>Setor</span>
+                    <span>Mensagem</span>
+                    <span>Solicitante</span>
+                    <span>Data</span>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+    <footer>
+       <form>
+
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome">
+            </div>
+
+            <div>
+                <label for="prontuario">Prontuário:</label>
+                <input type="text" id="prontuario" name="prontuario">
+            </div>
+
+            <div>
+                <label for="solicitante">Solicitante:</label>
+                <select id="solicitante" name="solicitante">
+                    <option>Tadeu</option>
+                    <option>Breno</option>
+                    <option>Monaliza</option>
+                    <option>Camila</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="setor">Setor:</label>
+                <select id="setor" name="setor">
+                    <option>2 Andar</option>
+                    <option>1 Andar</option>
+                    <option>Térreo 1</option>
+                    <option>Térreo 2</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="mensagem">Mensagem:</label>
+                <input type="text" id="mensagem" name="mensagem">
+            </div>
+
+            <button type="submit" class="criarPedido">Salvar</button>
+
+        </form>
+    </footer>
+
+    <script src="JavaScript/script.js"></script>
+</body>
+</html>
